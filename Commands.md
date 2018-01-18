@@ -53,10 +53,10 @@ Command | Function
 !roulette | Starts a roulette.
 !roulettestop | Stops the current roulette, if any. 
 !roulettecheck | Check when mod is able to run next roulette.
-!scramble | Starts a roulette.
-!scramblestop | Stops the current roulette, if any. 
-!scramblecheck | Check when mod is able to run next roulette.
-!move | Moves the mentioned user to a certain spot, ( !move @example 15 ).
+!scramble | Starts a scramble.
+!scramblestop | Stops the current scramble, if any. 
+!scramblecheck | Check when mod is able to run next scramble.
+!move | Moves the mentioned user to a certain spot, (`!move @example 15`).
 !setcd | Sets the cooldown of a command.
 !setimgtime | Sets a cooldown for images.
 !setimgspamamount | Sets a maximum amount of images an user can send on a thread of messages.
