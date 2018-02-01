@@ -50,10 +50,10 @@ Command | Function
 !timeout | Times out an user for a set amount of time.
 !ban | Bans a certain user from the room.
 !kick | Kick a certain user from the room.
-!roulette | Starts a roulette.
+!roulette [duration] [entry fee]| Starts a roulette.
 !roulettestop | Stops the current roulette, if any. 
 !roulettecheck | Check when mod is able to run next roulette.
-!scramble | Starts a scramble.
+!scramble [duration] [reward] [word length] | Starts a scramble.
 !scramblestop | Stops the current scramble, if any. 
 !scramblecheck | Check when mod is able to run next scramble.
 !move | Moves the mentioned user to a certain spot, (`!move @example 15`).
